@@ -1,1 +1,23 @@
-# hw04-grade
+10xs-MacBook-Pro:10x.js 10x$ node grade.js
+not passed
+ვერ გადალახა
+F
+10xs-MacBook-Pro:10x.js 10x$ node grade.js
+not passed
+ვერ გადალახა
+F
+10xs-MacBook-Pro:10x.js 10x$ node grade.js
+passed
+გადალახა
+E
+10xs-MacBook-Pro:10x.js 10x$ node grade.js
+passed
+შესანიშნავი
+A
+10xs-MacBook-Pro:10x.js 10x$ node grade.js
+passed
+შესანიშნავი
+A
+10xs-MacBook-Pro:10x.js 10x$ node -v
+v26.15.0
+10xs-MacBook-Pro:10x.js 10x$ 
